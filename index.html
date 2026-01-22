@@ -1,0 +1,376 @@
+<!-- Class 4 -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Montserrat"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Lato"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <title>Website #1</title>
+    <style>
+      #Header {
+        height: 51px;
+        background-color: #f44336;
+        display: flex;
+        box-shadow: 1px 2px 5px 0 rgba(0, 0, 0, 0.16),
+          0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+        width: 100%;
+        position: fixed;
+        top: 0px;
+      }
+
+      #Header2 {
+        text-decoration: none;
+        color: black;
+        background-color: white;
+        padding: 12px 24px;
+        font-size: 18px;
+      }
+
+      #header2 {
+        text-decoration: none;
+        color: black;
+        background-color: white;
+        padding: 12px 24px;
+        font-size: 18px;
+        display: none;
+      }
+
+      #Header3 {
+        text-decoration: none;
+        color: white;
+        padding: 12px 24px;
+        font-size: 18px;
+      }
+
+      div.Intro {
+        height: 519px;
+        background-color: #f44336;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      h1.Intro {
+        font-size: 64px;
+        margin: 16px;
+      }
+
+      p.Intro {
+        font-size: 24px;
+        margin: 24px;
+        font-family: "Lato", sans-serif;
+      }
+
+      button.Intro {
+        color: white;
+        border: none;
+        background-color: black;
+        padding: 12px 24px;
+        margin-top: 16px;
+        font-size: 18px;
+        font-family: Montserrat, sans-serif;
+        line-height: 1.4;
+      }
+
+      #Anchor1 {
+        margin-top: 64px;
+        margin-bottom: 64px;
+        padding-top: 64px;
+        padding-bottom: 64px;
+        padding: 0.01em 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      div.Anchor {
+        line-height: 1.5;
+        max-width: 700px;
+      }
+
+      h1.Anchor {
+        font-size: 36px;
+        font-weight: 400;
+        margin: 10px 0px;
+      }
+
+      h5.Anchor {
+        font-size: 18px;
+        margin: 10px 0px;
+        font-weight: 400;
+        padding-top: 32px;
+        padding-bottom: 32px;
+        font-family: "Lato", sans-serif;
+      }
+
+      p.Anchor {
+        font-size: 15px;
+        margin: 15px 0px;
+        font-family: "Lato", sans-serif;
+        color: #757575;
+      }
+
+      #SymbolA {
+        color: red;
+        font-size: 200px;
+        padding-top: 64px;
+        padding-bottom: 64px;
+        text-align: center;
+      }
+      #SymbolC {
+        color: red;
+        font-size: 200px;
+        padding-top: 64px;
+        padding-bottom: 64px;
+        text-align: center;
+      }
+
+      #cup1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: lightgray;
+      }
+
+      #cup2 {
+        padding: 0.01em 16px;
+        margin-top: 64px;
+        margin-bottom: 64px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 980px;
+      }
+
+      #cup3 {
+        display: flex;
+        line-height: 1.5;
+        justify-content: flex-start;
+        align-items: center;
+      }
+
+      div.cup {
+        line-height: 1.5;
+      }
+
+      h1.cup {
+        font-size: 36px;
+        margin: 10px 0px;
+        font-weight: 400;
+      }
+
+      h5.cup {
+        font-size: 18px;
+        margin: 10px 0px;
+        font-weight: 400;
+        padding-top: 32px;
+        padding-bottom: 32px;
+        font-family: "Lato", sans-serif;
+      }
+
+      p.cup {
+        font-size: 15px;
+        margin: 15px 0px;
+        font-family: "Lato", sans-serif;
+        color: #757575;
+      }
+
+      div.quote {
+        display: flex;
+        justify-content: center;
+        padding: 64px;
+        background-color: grey;
+      }
+
+      h1.quote {
+        color: white;
+        font-size: 24px;
+      }
+
+      div.footer {
+        color: gray;
+        padding-top: 64px;
+        padding-bottom: 64px;
+        text-align: center;
+        font-size: 24px;
+      }
+
+      div.footer2 {
+        color: gray;
+        padding-bottom: 32px;
+        text-align: center;
+        font-size: 18px;
+      }
+
+      p.footer2 {
+        line-height: 1.5px;
+        font-family: "Lato", sans-serif;
+      }
+
+      #header {
+        height: 51px;
+        background-color: #f44336;
+        display: none;
+        box-shadow: 1px 2px 5px 0 rgba(0, 0, 0, 0.16),
+          0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+        width: 100%;
+        position: fixed;
+        top: 0px;
+        z-index: 10;
+      }
+
+      #header i {
+        text-decoration: none;
+        color: white;
+        font-size: 24px;
+        padding: 8px 16px;
+        margin-right: 16px;
+      }
+
+      #header i:hover {
+        color: black;
+        background-color: white;
+      }
+
+      @media (max-width: 601px) {
+        #header2 {
+          display: flex;
+        }
+        #header {
+          display: flex;
+          justify-content: space-between;
+          flex-direction: row-reverse;
+        }
+        #Header3 {
+          display: none;
+        }
+        #Anchor2 {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        #SymbolA {
+          align-self: center;
+        }
+        #Anchor1 {
+          padding: 0.01em 16px;
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+        }
+        #cup2 {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; font-family: Montserrat, sans-serif">
+    <!-- Header -->
+    <div id="header">
+      <i href="" class="fa fa-bars"></i>
+      <a id="header2">Home</a>
+    </div>
+    <div id="Header">
+      <a id="Header2" href="">Home</a>
+      <a id="Header3" href="">Link 1</a>
+      <a id="Header3" href="">Link 2</a>
+      <a id="Header3" href="">Link 3</a>
+      <a id="Header3" href="">Link 4</a>
+    </div>
+    <!-- Intro -->
+    <div class="Intro">
+      <h1 class="Intro">START PAGE</h1>
+      <p class="Intro">Template by w3.css</p>
+      <button class="Intro">Get Started</button>
+    </div>
+
+    <!-- Anchor -->
+    <div id="Anchor1">
+      <div class="Anchor">
+        <div id="Anchor2">
+          <h1 class="Anchor">Lorem Ipsum</h1>
+          <h5 class="Anchor">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat.
+          </h5>
+          <p class="Anchor">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat
+            non proident, sunt in culpa qui officia deserunt mollit anim id est
+            laborum consectetur adipiscing elit, sed do eiusmod tempor
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+            veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+            ea commodo consequat.
+          </p>
+        </div>
+      </div>
+      <div>
+        <i id="SymbolA" class="fa fa-anchor"></i>
+      </div>
+    </div>
+    <!--cup-->
+    <div id="cup1">
+      <div id="cup2">
+        <i class="fa fa-coffee" id="SymbolC"></i>
+        <div id="cup3">
+          <div class="cup">
+            <h1 class="cup">Lorem Ipsum</h1>
+            <h5 class="cup">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </h5>
+            <p class="cup">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat
+              cupidatat non proident, sunt in culpa qui officia deserunt mollit
+              anim id est laborum consectetur adipiscing elit, sed do eiusmod
+              tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+              minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+              aliquip ex ea commodo consequat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="quote">
+      <h1 class="quote">Quote of the day: live life</h1>
+    </div>
+    <div class="footer">
+      <i class="fa fa-facebook-official w3-hover-opacity"></i>
+      <i class="fa fa-instagram w3-hover-opacity"></i>
+      <i class="fa fa-snapchat w3-hover-opacity"></i>
+      <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+      <i class="fa fa-twitter w3-hover-opacity"></i>
+      <i class="fa fa-linkedin w3-hover-opacity"></i>
+    </div>
+    <div class="footer2">
+      <p class="footer2">powered by w3.css</p>
+    </div>
+  </body>
+</html>
